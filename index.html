@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Numeros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <img src="images/logo.svg" alt="">
+        <span>Numbers</span>
+    </nav>
+
+    <aside>
+        <span>Online - Gratuito</span>
+    </aside>
+
+    <main class="container">
+
+        <!-- COLUNA ESQUERDA: Título -->
+        <div class="info">
+            <h1>Sorteador <br> de Números</h1>
+        </div>
+
+        <!-- COLUNA DIREITA: Formulário -->
+        <div class="sortear">
+            <div class="instrucoes">
+                <h3>Quero sortear:</h3>
+                <span>
+                    defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!
+                </span>
+            </div>
+
+            <div class="inputs">
+                <div class="input">
+                    <h3>Números</h3>
+                    <input type="text" id="input-1">
+                </div>
+
+                <div class="input">
+                    <h3>De</h3>
+                    <input type="text" id="input-2">
+                </div>
+
+                <div class="input">
+                    <h3>De</h3>
+                    <div class="wrap">
+                        <input type="text" id="input-3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="check">
+                <input type="checkbox" id="checkbox">
+                <label for="checkbox" class="button"></label>
+                <span>Não repetir números</span>
+            </div>
+
+            <button id="sortear" class="enter">Sortear <img src="images/seta.svg" alt=""></button>
+        </div>
+
+        <!-- COLUNA ESQUERDA (linha 2): Perguntas frequentes -->
+        <div class="sections">
+            <section class="suport">
+                <div class="caixa-de-texto">
+                    <img src="images/icon-person.svg" alt="icone1">
+                    <span>Como funciona o sorteador de números?</span>
+                </div>
+                <span class="details">
+                    O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.
+                </span>
+            </section>
+
+            <section class="suport">
+                <div class="caixa-de-texto">
+                    <img src="images/icon-person.svg" alt="icone1">
+                    <span>Posso escolher o intervalo dos números?</span>
+                </div>
+                <span class="details">
+                    Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.
+                </span>
+            </section>
+        </div>
+
+    </main>
+
+    <div class="tela-resultado" id="tela-resultado">
+        <h2>Resultado do Sorteio</h2>
+        <span class="contador-resultado" id="contador-resultado">1º Resultado</span>
+        
+        <div class="numeros-sorteados" id="numeros-sorteados"></div>
+        
+        <button class="enter" id="sortear-novamente">
+            Sortear Novamente
+            <img src="images/reload.svg" alt="">
+        </button>
+
+        <button class="enter" id="voltar">
+            Voltar
+            <img src="images/seta.svg" alt="">
+        </button>
+    </div>
+        
+
+    <script src="scripts.js"></script>
+</body>
+</html>
